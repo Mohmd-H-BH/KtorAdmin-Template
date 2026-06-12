@@ -1,6 +1,6 @@
 package ir.amirreza.preview
 
-import preview.KtorAdminPreview
+import ir.amirroid.ktoradmin.preview.KtorAdminPreview
 
 object ImagePreview : KtorAdminPreview() {
     override val key: String

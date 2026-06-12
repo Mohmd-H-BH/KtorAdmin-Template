@@ -1,7 +1,7 @@
 package ir.amirreza.dashboard.text
 
-import dashboard.simple.TextDashboardSection
-import models.chart.TextDashboardAggregationFunction
+import ir.amirroid.ktoradmin.dashboard.simple.TextDashboardSection
+import ir.amirroid.ktoradmin.models.chart.TextDashboardAggregationFunction
 
 class LastProductDashboardSection : TextDashboardSection() {
     override val tableName: String

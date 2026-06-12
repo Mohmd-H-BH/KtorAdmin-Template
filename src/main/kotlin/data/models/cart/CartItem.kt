@@ -1,9 +1,9 @@
 package ir.amirreza.data.models.cart
 
-import annotations.exposed.ExposedTable
-import annotations.info.ColumnInfo
-import annotations.info.IgnoreColumn
-import annotations.references.ManyToOneReferences
+import ir.amirroid.ktoradmin.annotations.exposed.ExposedTable
+import ir.amirroid.ktoradmin.annotations.info.ColumnInfo
+import ir.amirroid.ktoradmin.annotations.info.IgnoreColumn
+import ir.amirroid.ktoradmin.annotations.references.ManyToOneReferences
 import ir.amirreza.data.models.products.Product
 import org.jetbrains.exposed.sql.Table
 

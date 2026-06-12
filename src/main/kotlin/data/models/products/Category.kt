@@ -1,12 +1,12 @@
 package ir.amirreza.data.models.products
 
-import annotations.display.DisplayFormat
-import annotations.exposed.ExposedTable
-import annotations.info.ColumnInfo
-import annotations.info.IgnoreColumn
-import annotations.query.AdminQueries
-import annotations.references.ManyToOneReferences
-import annotations.text_area.TextAreaField
+import ir.amirroid.ktoradmin.annotations.display.DisplayFormat
+import ir.amirroid.ktoradmin.annotations.exposed.ExposedTable
+import ir.amirroid.ktoradmin.annotations.info.ColumnInfo
+import ir.amirroid.ktoradmin.annotations.info.IgnoreColumn
+import ir.amirroid.ktoradmin.annotations.query.AdminQueries
+import ir.amirroid.ktoradmin.annotations.references.ManyToOneReferences
+import ir.amirroid.ktoradmin.annotations.text_area.TextAreaField
 import org.jetbrains.exposed.sql.ReferenceOption
 import org.jetbrains.exposed.sql.Table
 

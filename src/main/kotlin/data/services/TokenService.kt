@@ -1,6 +1,6 @@
 package ir.amirreza.data.services
 
-import authentication.KtorAdminPrincipal
+import ir.amirroid.ktoradmin.authentication.KtorAdminPrincipal
 import ir.amirreza.data.crypto.PasswordHasher
 import ir.amirreza.data.models.profile.TokenTable
 import ir.amirreza.data.models.profile.UserRole

@@ -9,6 +9,7 @@ fun main(args: Array<String>) {
 }
 
 fun Application.module() {
+    println("port: ${environment.config.property("ktor.deployment.port").getString()}")
     val database = getDatabase()
     configureSerialization()
     configureDatabases(database)

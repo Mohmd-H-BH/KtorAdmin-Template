@@ -1,15 +1,17 @@
 ktor:
-  development: true
+  development: false
   application:
-    development: true
     modules:
       - ir.amirreza.ApplicationKt.module
   deployment:
     port: "$PORT:8080"
+    #port: ${PORT:8080} # or "$PORT:8080"
+
     host: 0.0.0.0
 
 db:
-  username: "$POSTGRES_USER"
-  password: "$POSTGRES_PASSWORD"
-  url: "$DATABASE_URL"
+  username: "$PGUSER"
+  password: "$PGPASSWORD"
+  #url: "$PGHOST"
+  url: "$URL"
   driver: "org.postgresql.Driver"

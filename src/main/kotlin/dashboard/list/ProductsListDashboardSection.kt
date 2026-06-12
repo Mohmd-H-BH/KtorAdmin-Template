@@ -1,6 +1,6 @@
 package ir.amirreza.dashboard.list
 
-import dashboard.list.ListDashboardSection
+import ir.amirroid.ktoradmin.dashboard.list.ListDashboardSection
 
 class ProductsListDashboardSection : ListDashboardSection() {
     override val tableName: String

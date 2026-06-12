@@ -1,7 +1,7 @@
 package ir.amirreza.data.value_mapper
 
 import ir.amirreza.data.crypto.PasswordHasher
-import mapper.KtorAdminValueMapper
+import ir.amirroid.ktoradmin.mapper.KtorAdminValueMapper
 
 object PasswordValueMapper : KtorAdminValueMapper {
     override val key: String

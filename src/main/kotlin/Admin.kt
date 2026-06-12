@@ -4,8 +4,8 @@ import io.ktor.server.application.*
 import ir.amirreza.dashboard.AdminDashboard
 import ir.amirreza.data.value_mapper.PasswordValueMapper
 import ir.amirreza.preview.ImagePreview
-import models.menu.Menu
-import plugins.KtorAdmin
+import ir.amirroid.ktoradmin.models.menu.Menu
+import ir.amirroid.ktoradmin.plugins.KtorAdmin
 
 const val MEDIA_PATH = "uploads"
 const val MEDIA_ROOT = "uploads"

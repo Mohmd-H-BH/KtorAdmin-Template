@@ -1,6 +1,5 @@
 package ir.amirreza.dashboard
 
-import dashboard.KtorAdminDashboard
 import ir.amirreza.dashboard.chart.ProductsChartDashboardSection
 import ir.amirreza.dashboard.chart.UsersChartDashboardSection
 import ir.amirreza.dashboard.list.ProductsListDashboardSection
@@ -8,6 +7,7 @@ import ir.amirreza.dashboard.text.CartItemQuantityDashboardSection
 import ir.amirreza.dashboard.text.LastProductDashboardSection
 import ir.amirreza.dashboard.text.ProductsPriceDashboardSection
 import ir.amirreza.dashboard.text.UserCountDashboardSection
+import ir.amirroid.ktoradmin.dashboard.KtorAdminDashboard
 
 class AdminDashboard : KtorAdminDashboard() {
     override fun KtorAdminDashboard.configure() {

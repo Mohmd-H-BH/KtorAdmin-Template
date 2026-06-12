@@ -7,15 +7,16 @@ val ktor_version: String by project
 val logback_version: String by project
 
 plugins {
-    kotlin("jvm") version "2.1.0"
+    kotlin("jvm") version "2.4.0"
     id("io.ktor.plugin") version "3.1.1"
-    id("com.google.devtools.ksp") version "2.1.0-1.0.29"
-    id("org.jetbrains.kotlin.plugin.serialization") version "2.1.0"
+    // Update the version here
+    id("com.google.devtools.ksp") version "2.3.9"
+    id("org.jetbrains.kotlin.plugin.serialization") version "2.4.0"
     application
 }
 
 group = "ir.amirreza"
-version = "0.0.1"
+version = "0.0.8"
 
 
 java {
@@ -57,7 +58,7 @@ dependencies {
     implementation("org.postgresql:postgresql:42.7.4")
 
     // KtorAdmin
-    val ktorAdmin = "0.0.1"
+    val ktorAdmin = "0.0.8"
     implementation("io.github.amirroid:KtorAdmin:$ktorAdmin")
     ksp("io.github.amirroid:KtorAdmin:$ktorAdmin")
 

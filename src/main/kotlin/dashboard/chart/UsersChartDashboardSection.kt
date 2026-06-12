@@ -1,10 +1,10 @@
 package ir.amirreza.dashboard.chart
 
-import dashboard.chart.ChartDashboardSection
+import ir.amirroid.ktoradmin.dashboard.chart.ChartDashboardSection
 import ir.amirreza.data.models.profile.UserRole
-import models.chart.AdminChartStyle
-import models.chart.ChartDashboardAggregationFunction
-import models.chart.ChartField
+import ir.amirroid.ktoradmin.models.chart.AdminChartStyle
+import ir.amirroid.ktoradmin.models.chart.ChartDashboardAggregationFunction
+import ir.amirroid.ktoradmin.models.chart.ChartField
 
 class UsersChartDashboardSection : ChartDashboardSection() {
     override val aggregationFunction: ChartDashboardAggregationFunction
